@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "generatedAt": "2026-09-22T20:18:30.582Z",
+  "generatedAt": "2026-12-19T04:39:55.749Z",
   "plugins": {
     "claude": {
-      "version": "1.0.1",
+      "version": "1.0.2",
       "minApp": "1.2.0",
       "providers": [
         "claude"
       ],
       "path": "providers/claude",
       "files": {
-        "manifest.json": "6dacf11d0597a26c317addfeaccb73c057eb6a7e4c03534837f522658fe0947c",
-        "index.js": "ef8056301a386d2f0f8f371b07dacfe95c140fc0d1f121231a09ffaf9a973290"
+        "manifest.json": "d65bd6136d160dd23fcf87b165b45cf07d0ac6bbda57bb5c50a0075f66b6d7dd",
+        "index.js": "eda034ebebcb683c14f1148b668d7f0d8ba572f52ac7dc289105bdfda4b7467d"
       }
     },
     "openai": {
